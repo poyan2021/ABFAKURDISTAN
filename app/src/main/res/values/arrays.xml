@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="base_layers">
+        <item>نقشهٔ خیابانی (OpenStreetMap)</item>
+        <item>تصویر ماهواره‌ای</item>
+        <item>ماهواره‌ای + نام معابر</item>
+        <item>نقشهٔ توپوگرافی</item>
+    </string-array>
+
+    <string-array name="pipe_materials">
+        <item>پلی‌اتیلن (PE)</item>
+        <item>پی‌وی‌سی (PVC)</item>
+        <item>فولادی</item>
+        <item>چدن داکتیل</item>
+        <item>چدن خاکستری</item>
+        <item>آزبست سیمان (AC)</item>
+        <item>بتنی</item>
+        <item>فایبرگلاس (GRP)</item>
+        <item>گالوانیزه</item>
+        <item>مسی</item>
+        <item>نامشخص</item>
+    </string-array>
+
+    <string-array name="pipe_sizes">
+        <item>32</item>
+        <item>40</item>
+        <item>50</item>
+        <item>63</item>
+        <item>75</item>
+        <item>90</item>
+        <item>110</item>
+        <item>125</item>
+        <item>140</item>
+        <item>160</item>
+        <item>180</item>
+        <item>200</item>
+        <item>225</item>
+        <item>250</item>
+        <item>280</item>
+        <item>315</item>
+        <item>355</item>
+        <item>400</item>
+        <item>450</item>
+        <item>500</item>
+        <item>600</item>
+        <item>700</item>
+        <item>800</item>
+        <item>900</item>
+        <item>1000</item>
+        <item>1200</item>
+    </string-array>
+</resources>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.AbfaLogger" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/abfa_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/abfa_blue_light</item>
+        <item name="colorOnPrimaryContainer">@color/abfa_blue_dark</item>
+        <item name="colorSecondary">@color/abfa_teal</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface_card</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:statusBarColor">@color/abfa_blue_dark</item>
+        <item name="android:navigationBarColor">@color/abfa_blue_dark</item>
+    </style>
+
+    <style name="AbfaButton" parent="Widget.Material3.Button">
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">4dp</item>
+        <item name="android:insetBottom">4dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="AbfaButtonTonal" parent="Widget.Material3.Button.TonalButton">
+        <item name="android:textSize">14sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:insetTop">4dp</item>
+        <item name="android:insetBottom">4dp</item>
+        <item name="cornerRadius">12dp</item>
+    </style>
+
+    <style name="AbfaButtonOutlined" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:insetTop">2dp</item>
+        <item name="android:insetBottom">2dp</item>
+        <item name="cornerRadius">10dp</item>
+    </style>
+
+</resources>

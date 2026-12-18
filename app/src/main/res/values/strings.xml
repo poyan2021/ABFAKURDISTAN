@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ثبت موقعیت اتفاقات آبفا کردستان</string>
+    <string name="app_title_full">ثبت موقعیت مکانی اتفاقات شرکت آب و فاضلاب کردستان</string>
+
+    <!-- Top bar -->
+    <string name="counter_fmt">نقاط ثبت‌شده: %1$d  (هر %2$d نقطه، فایل اکسل ساخته می‌شود)</string>
+
+    <!-- Map / layers -->
+    <string name="base_layer">🗺 نقشه پایه</string>
+    <string name="choose_base_layer">انتخاب نقشه پایه</string>
+    <string name="zoom_in">+</string>
+    <string name="zoom_out">−</string>
+    <string name="attr_osm">© مشارکت‌کنندگان OpenStreetMap</string>
+    <string name="attr_esri">تصویر ماهواره‌ای: Esri, Maxar, Earthstar Geographics</string>
+    <string name="attr_esri_hybrid">ماهواره‌ای + نام معابر: Esri, Maxar, Earthstar Geographics</string>
+    <string name="attr_topo">© OpenTopoMap (CC-BY-SA) — داده: OpenStreetMap</string>
+
+    <!-- Coordinate readout -->
+    <string name="coords_title">مختصات نقطهٔ انتخاب‌شده (UTM زون ۳۸ شمالی)</string>
+    <string name="coords_empty">هنوز نقطه‌ای انتخاب نشده است</string>
+    <string name="coords_fmt">X = %1$s   |   Y = %2$s</string>
+    <string name="latlon_fmt">عرض: %1$s   طول: %2$s</string>
+    <string name="accuracy_fmt">دقت GPS: حدود %1$s متر</string>
+    <string name="accuracy_unknown">دقت GPS: در حال دریافت…</string>
+
+    <!-- Fine tune -->
+    <string name="fine_tune_title">جابه‌جایی دقیق نقطه (گام حرکت)</string>
+    <string name="step_1">۱ متر</string>
+    <string name="step_5">۵ متر</string>
+    <string name="step_10">۱۰ متر</string>
+    <string name="move_up">▲ شمال</string>
+    <string name="move_down">▼ جنوب</string>
+    <string name="move_left">◀ غرب</string>
+    <string name="move_right">▶ شرق</string>
+
+    <!-- Main buttons -->
+    <string name="btn_my_location">📍 موقعیت فعلی من</string>
+    <string name="btn_point_center">➕ نقطه در مرکز نقشه</string>
+    <string name="btn_save_point">✅ ثبت مشخصات این نقطه</string>
+    <string name="btn_export">📊 خروجی اکسل و ارسال</string>
+    <string name="btn_list">📋 لیست نقاط</string>
+    <string name="hint_drag">نقطهٔ نارنجی را با انگشت نگه‌دارید و بکشید، یا روی نقشه ضربه بزنید تا جابه‌جا شود.</string>
+
+    <!-- Dialog -->
+    <string name="dialog_title">ثبت مشخصات نقطه</string>
+    <string name="label_material">جنس لوله</string>
+    <string name="label_size">سایز لوله (میلی‌متر)</string>
+    <string name="label_recorder">نام ثبت‌کننده</string>
+    <string name="save">ذخیره</string>
+    <string name="cancel">انصراف</string>
+    <string name="err_material">جنس لوله را انتخاب کنید.</string>
+    <string name="err_size">سایز لوله را وارد یا انتخاب کنید.</string>
+    <string name="err_recorder">نام ثبت‌کننده را وارد کنید.</string>
+
+    <!-- Markers -->
+    <string name="draft_marker_title">نقطهٔ جدید (قابل جابه‌جایی)</string>
+    <string name="marker_title_fmt">نقطهٔ شمارهٔ %1$d</string>
+
+    <!-- Messages -->
+    <string name="msg_saved_fmt">نقطهٔ شمارهٔ %1$d ثبت شد.</string>
+    <string name="msg_waiting_fix">در حال دریافت موقعیت از GPS… چند لحظه صبر کنید و دوباره تلاش کنید (زیر آسمان باز دقت بهتر است).</string>
+    <string name="msg_no_point">ابتدا یک نقطه روی نقشه مشخص کنید.</string>
+    <string name="msg_no_points">هیچ نقطه‌ای برای خروجی گرفتن ثبت نشده است.</string>
+    <string name="msg_export_ok_fmt">فایل اکسل با %1$d نقطه ساخته شد.</string>
+    <string name="msg_auto_export_fmt">%1$d نقطه ثبت شد؛ فایل اکسل به‌صورت خودکار ساخته شد.</string>
+    <string name="msg_export_error_fmt">خطا در ساخت فایل اکسل: %1$s</string>
+    <string name="msg_permission_needed">برای نمایش موقعیت فعلی، اجازهٔ دسترسی به مکان لازم است.</string>
+    <string name="msg_outside_zone">هشدار: این نقطه خارج از محدودهٔ زون ۳۸ است؛ مختصات با فرض زون ۳۸ محاسبه شد.</string>
+    <string name="share_with">ارسال فایل اکسل با…</string>
+    <string name="share_text_fmt">فایل اکسل موقعیت %1$d نقطه — شرکت آب و فاضلاب کردستان</string>
+    <string name="file_saved_at_fmt">مسیر فایل: %1$s</string>
+
+    <!-- Points list -->
+    <string name="points_list_title">لیست نقاط ثبت‌شده</string>
+    <string name="item_fmt">%1$d. %2$s — %3$s میلی‌متر</string>
+    <string name="item_coords_fmt">X: %1$s   Y: %2$s</string>
+    <string name="item_recorder_fmt">ثبت‌کننده: %1$s   |   %2$s</string>
+    <string name="delete">حذف</string>
+    <string name="delete_all">🗑 حذف همهٔ نقاط</string>
+    <string name="confirm_delete_all">آیا همهٔ نقاط ثبت‌شده حذف شوند؟ این کار برگشت‌پذیر نیست.</string>
+    <string name="confirm_delete_one">این نقطه حذف شود؟</string>
+    <string name="yes">بله</string>
+    <string name="no">خیر</string>
+    <string name="empty_list">هنوز نقطه‌ای ثبت نشده است.</string>
+    <string name="close">بستن</string>
+</resources>
